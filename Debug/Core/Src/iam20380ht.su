@@ -1,0 +1,13 @@
+iam20380ht.c:8:14:IAM20380HT_GetSensitivity	16	static
+iam20380ht.c:35:13:IAM20380HT_CS_Low	16	static
+iam20380ht.c:49:13:IAM20380HT_CS_High	16	static
+iam20380ht.c:70:19:IAM20380HT_WriteReg	24	static
+iam20380ht.c:117:19:IAM20380HT_ReadReg	40	static
+iam20380ht.c:187:19:IAM20380HT_ReadRegs	32	static
+iam20380ht.c:249:19:IAM20380HT_ReadWhoAmI	16	static
+iam20380ht.c:264:19:IAM20380HT_SetFullScale	24	static
+iam20380ht.c:303:19:IAM20380HT_Init	24	static
+iam20380ht.c:462:19:IAM20380HT_ReadRaw	24	static
+iam20380ht.c:525:19:IAM20380HT_ReadDPS	24	static
+iam20380ht.c:574:19:IAM20380HT_ReadTemperature	24	static
+iam20380ht.c:625:9:IAM20380HT_DataReady	24	static
